@@ -1,0 +1,65 @@
+.bg-dark-zinc { background-color: #27272a; }
+.text-zinc { color: #d4d4d8; }
+.navbar {
+position: fixed;
+top: 0;
+width: 100%;
+z-index: 1000;
+background-color: #000000;
+color: #ffffff;
+}
+#navbarNav {
+font-weight: 500;
+
+}
+.nom-mun{
+    margin-top: -150px;
+}
+.bd{
+    float: right;
+    width: 100%;
+    height: 90%;
+    margin-bottom: 15%;
+}
+#titulo-1{
+    font-weight: bold;
+    color: white;
+    padding-left: 80px;
+}
+#sub-1{
+    font-weight: 700;
+    color: white;
+    padding-left: 80px;
+    padding-bottom: 5%;
+}
+
+#lie:hover {
+color: #ffffff;
+}
+#lie{
+    margin-right: 10px;
+}
+
+.form-control {
+color: #000000; /* Color negro para el texto ingresado */
+background-color: #444444;/* Fondo blanco para el campo de búsqueda */
+border: 0px solid #444444;
+}
+.form-control::placeholder {
+color: #888888; /* Color gris para el texto de placeholder */
+}
+
+.pie_pagina {
+bottom: 0;
+width: 100%;
+background-color: #000000;
+font-size: 14px;
+color: #ffffff;
+padding: 10px 0;
+text-align: center;
+}
+.link-footer {
+color: #ffffff;
+text-decoration: none;
+font-weight: 600;
+}

@@ -1,0 +1,246 @@
+.custom-menu-txt{
+    font-size: 20px;
+  }
+  .custom-black {
+  background-color: black;
+  color: #ffffff !important; /* o background-color según el contexto */
+  
+  }
+ 
+
+.img_sub_menu{
+margin: 0px;
+
+height:900px ;
+color: #ebebeb;
+text-align: center;
+padding-top: 78%;
+text-shadow: 2px 2px 3px black;
+font-size: large;
+
+}
+#lie{
+    margin-right: 10px;
+}
+
+.btn-act{
+    background-color: darkgreen;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #000000;
+    color: #ffffff;
+}
+#navbarNav {
+    font-weight: 500;
+
+}
+
+.pie_pagina {
+
+    bottom: 0;
+    width: 100%;
+    background-color: #000000;
+    font-size: 14px;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: center;
+}
+.link-footer {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.form-control {
+    color: #000000; /* Color negro para el texto ingresado */
+    background: #444444;/* Fondo blanco para el campo de búsqueda */
+    border: 0px solid #444444;
+    transition: 0.2s !important;
+}
+.form-control::placeholder {
+    color: #888888; /* Color gris para el texto de placeholder */
+}
+
+.sub_menu{
+    background-color: #000000;
+
+}
+row {
+    margin-left: 10%;
+}
+
+
+.button:hover{
+    background-color: #c8c3c3;
+}
+
+.boton-notificacion {
+    background-color: #F8F4F4;
+    border: none;
+    align-items: center;
+    width: 80%;
+    height: 50px;
+    border-radius: 50px;
+    padding: 10px 10px;
+    margin-top: 30px;
+    margin-left: 10%;
+}
+.noti {
+    font-weight: 700;
+    float: left;
+    margin-left: 25px;
+    margin-top: 3px;
+}
+.row-4 {
+    margin-bottom: 40px;
+}
+
+.boton-notificacion:hover {
+    background-color: #cccccc;
+}
+.linea-div {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.row-arriba {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+.notifi {
+    font-weight: bold;
+    font-size: 30px;
+    margin: auto;
+   
+}
+.usuario {
+    float: right;
+}
+#padre{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 9%;
+    width: 80%;
+}
+.tite {
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 10%;
+    margin-top: 50px;
+}
+
+.usuario {
+    border-radius: 50%; 
+    width: 150px; 
+    height: 150px;
+    margin-top: 50px;
+    margin-left: 30%;
+    object-fit: cover; 
+}
+.notifi-1 {
+    font-weight: 500;
+    font-size: 15px;
+    margin: auto;
+}
+#tex {
+    width: 100%;
+}
+
+#user{
+    width:29px ;
+    height:20px ;
+    margin-top: 4px;
+    margin-left: 4px;
+    margin-right: 0px;
+}
+
+.datos {
+    border: none;
+    padding: 10%; /* Espaciado interno */
+    width: 80%;
+}
+.tituloinf{
+    font-weight: bold;
+    margin-left: 15%;
+}
+.edittitule{
+    font-weight: bold;
+    font-size: 25px;
+    margin-left: 10%;
+    margin-top: 40px;
+}
+
+.SubInfo{
+    font-weight: 450;
+    font-size: 18px;
+}
+#botttob{
+    margin-left: 9%;
+}
+
+.subInfo{
+    font-weight: 400;
+    font-size: 17px;
+}
+.btn-primary {
+    border-radius: 10px;
+    color: rgb(212, 203, 203);
+    font-weight: 600;
+    width: 40%;
+    border: none;
+    margin-top: 25px;
+    height: 40  px;
+    background-color: #365B2D;
+    border-color: #365B2D;
+}
+
+.btn-primary:hover {
+    background-color: #47743b;
+    border-color: #47743b;
+}
+
+.guardar{
+    border-radius: 10px;
+    color: rgb(212, 203, 203);
+    font-weight: 600;
+    width: 10%;
+    border: none;
+    height: 45px;
+    margin: 4px;
+    background-color: #365B2D;
+    border-color: #365B2D;
+}
+
+.guardar:hover{
+    color: white;
+    background-color: #47743b;
+    border-color: #47743b;
+}
+
+.EditarForm{
+    padding: 10px; 
+    background-color: #F1E8E8;
+    margin-left: 10%;
+    margin-right: 40%;
+    width: 80%;
+    border-radius: 10px;
+    height: 40px;
+    border-color: #f8f0f0;
+    border: 2px;
+}
+label{
+    margin-left: 10%;
+    font-weight: bold;
+}
+
+.EditarForm:focus{
+    outline: none;
+    background: #cccccc;
+}
+
